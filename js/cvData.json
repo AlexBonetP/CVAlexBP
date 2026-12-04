@@ -142,7 +142,7 @@
   "formacio_complementaria": [
     {
       "anys": "2022-2026",
-      "titol": "Formación tècnica informática moderna (montaje, instalación y configuración de ordenadores a nivell PYME, CCNA Cisco, LPIC 1 i 2 Linux, Python PCAP, Certificado de professionalidad IFCD0111 programació en llenguatges estructurats: SQL, HTML, CSS, JS, NODE.JS, EXPRESS, JWT  710 h con prácticas. Curso de administrador de sistemas linux de 200 h. con disenño, montaje y configuración de redes, DHCP, DNS, SAMBA, NFS, NGINX, etc.",
+      "titol": "Formación tècnica informática moderna (montaje, instalación y configuración de ordenadores a nivell PYME, CCNA Cisco, LPIC 1 y 2 Linux, Python PCAP, Certificado de professionalidad IFCD0111 programació en llenguatges estructurats: SQL, HTML, CSS, JS, NODE.JS, EXPRESS, JWT  710 h con prácticas. Curso de administrador de sistemas linux de 200 h. con disenño, montaje y configuración de redes, DHCP, DNS, SAMBA, NFS, NGINX, etc.",
       "assignatures": []
     },
     {
@@ -166,11 +166,14 @@
       "nom": "Cursos de programación para certificación Java SE, ME i JEE"
     },
     {
-      "nom": "Administrador de BBDD y sistemas Linux con Apache server"
+      "nom": "Administrador de BBDD con Apache server"
     },
     {
       "nom": "instalación y configuración de ordenadores y redes a nivel PYME"
     },
+    {
+      "nom": "Administrador de sistemas linux, especializado en debian, ubuntu y ubuntu server"
+    }
     {
       "nom": "Curso CISCO de preparación certificación CCNA en redes informàticas"
     },
@@ -181,7 +184,7 @@
       "nom": "curso programación Python de preparación certificación PCAP."
     },
     {
-      "nom": "MySQL + HTML + CSS + JS NODE.JS EXPRESS y desarrollo de frontend backend i bases de datos."
+      "nom": "MySQL + HTML + CSS + JS NODE.JS EXPRESS y desarrollo de frontend backend y bases de datos."
     }
   ],
    "proyectos":{
@@ -192,7 +195,9 @@
       {"pr": "3. Diseño y desarrollo del sistema anterior de `triggers, procedures, eventos y funciones del servicio bicing´."},
       {"pr": "4. Desarrollo en Javascript de un sistema de gestión de eventos con el uso de Node.JS"},
       {"pr": "5. MyTODO's — Aplicación web de gestión de tareas (CRUD) con persistencia en LocalStorage."},
-      {"pr": "6. Desarrollo, creación e implementación de un sistema gestor de clientes con DB + frontend + backend."}
+      {"pr": "6. Desarrollo, creación e implementación de un sistema gestor de clientes con DB + frontend + backend."},
+      {"pr": "7. Creación de webapp de captación de leads full stack con integración en crm y gestor de email" },
+      {"pr": "8. Creación de varios mvp (producto mínimo viable) de webs para farmàcia, criogénia, restaurante y fiesta celebración(proycto terminado)}   
    ]
    }
   }
